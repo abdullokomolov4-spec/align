@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta IT School</title>
+<meta name="description" content="Meta IT School: Andijondagi IT o'quv markazi. Frontend, Backend, bolalar uchun IT va robototexnika kurslari.">
+<meta name="theme-color" content="#0a0a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="container nav">
+    <a class="logo" href="#bosh" data-link aria-label="Meta IT School bosh sahifa">
+      <span class="logo-mark">M</span><span class="logo-text">Meta <b>IT School</b></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Asosiy menyu">
+      <a href="#bosh" data-link data-nav="bosh">Bosh sahifa</a>
+      <a href="#kurslar" data-link data-nav="kurslar">Kurslar</a>
+      <a href="#haqimizda" data-link data-nav="haqimizda">Biz haqimizda</a>
+      <a href="#natijalar" data-link data-nav="natijalar">Natijalar</a>
+      <a href="#royxat" data-link data-nav="royxat">Aloqa</a>
+      <a class="btn btn-lime menu-cta" href="#royxat" data-link>Ro'yxatdan o'tish</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ BOSH SAHIFA ============ -->
+<section class="page" id="page-bosh" data-title="Meta IT School | Andijondagi IT o'quv markazi">
+  <div class="hero">
+    <div class="blob b1" aria-hidden="true"></div>
+    <div class="blob b2" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill"><i class="dot"></i> Andijon · Yangi guruhlarga qabul ochiq</span>
+        <h1>IT kasbni <span class="grad">Meta IT School</span> bilan boshlang</h1>
+        <p class="lead">Frontend, Backend, bolalar uchun IT va robototexnika. Amaliy dars, mentor yordami va tayyor loyihalar bilan o'qing hamda real ish topishga tayyorlaning.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lime" href="#royxat" data-link>Kursga yozilish <span class="arr">→</span></a>
+          <a class="btn btn-ghost" href="#kurslar" data-link>Kurslarni ko'rish</a>
+        </div>
+        <ul class="mini-stats">
+          <li><b data-count="700" data-suffix="+">700+</b><span>o'quvchi tayyorlangan</span></li>
+          <li><b data-count="5" data-suffix=" yil">5 yil</b><span>mentor tajribasi</span></li>
+          <li><b>5.0</b><span>Yandex Maps bahosi</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>meta.js</span></div>
+<pre><code><span class="c-k">const</span> <span class="c-v">talaba</span> = {
+  ism: <span class="c-s">"Sen"</span>,
+  yonalish: <span class="c-s">"Frontend"</span>,
+  maqsad: <span class="c-s">"IT kasb egasi"</span>
+};
+
+<span class="c-k">function</span> <span class="c-f">boshlash</span>() {
+  <span class="c-k">return</span> <span class="c-s">"Meta IT School"</span>;
+}<span class="caret"></span></code></pre>
+        </div>
+        <div class="float-chip fc1"><span>🏆</span> Sertifikat va diplom</div>
+        <div class="float-chip fc2"><span>📶</span> Bepul Wi-Fi</div>
+        <div class="float-chip fc3"><span>💻</span> Bepul coworking</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Frontend</span><span>Backend</span><span>Ma'lumotlar bazasi</span><span>Robototexnika</span><span>Bolalar uchun IT</span>
+    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Frontend</span><span>Backend</span><span>Ma'lumotlar bazasi</span><span>Robototexnika</span><span>Bolalar uchun IT</span>
+  </div></div>
+
+  <div class="container section">
+    <div class="sec-head rv">
+      <span class="eyebrow">Yo'nalishlar</span>
+      <h2>Qaysi yo'nalish sizga mos?</h2>
+      <p>Katta yoshlilar uchun web dasturlash, 7-19 yoshdagilar uchun IT va robototexnika.</p>
+    </div>
+    <div class="bento">
+      <article class="card c-lg rv tilt" style="--hue:#7c5cff">
+        <span class="chip">Bootcamp</span>
+        <h3>Frontend</h3>
+        <p>HTML, CSS, JavaScript va zamonaviy frontend texnologiyalari. Saytlar va web ilovalar yasashni o'rganasiz.</p>
+        <a class="link" href="#kurslar" data-link>Batafsil <span>→</span></a>
+      </article>
+      <article class="card rv tilt" style="--hue:#3de0ff">
+        <span class="chip">Bootcamp</span>
+        <h3>Backend</h3>
+        <p>Server tomoni va ma'lumotlar bazasi bilan ishlash.</p>
+        <a class="link" href="#kurslar" data-link>Batafsil <span>→</span></a>
+      </article>
+      <article class="card rv tilt" style="--hue:#c9ff4a">
+        <span class="chip">7-19 yosh</span>
+        <h3>Bolalar uchun IT</h3>
+        <p>Dasturlashga qiziqarli va tushunarli kirish.</p>
+        <a class="link" href="#kurslar" data-link>Batafsil <span>→</span></a>
+      </article>
+      <article class="card c-lg rv tilt" style="--hue:#ff7a59">
+        <span class="chip">7-19 yosh</span>
+        <h3>Robototexnika</h3>
+        <p>Robotlarni yig'ish va dasturlash orqali muhandislik fikrlashini rivojlantiring.</p>
+        <a class="link" href="#kurslar" data-link>Batafsil <span>→</span></a>
+      </article>
+    </div>
+  </div>
+
+  <div class="container section">
+    <div class="sec-head rv">
+      <span class="eyebrow">Afzalliklar</span>
+      <h2>Nega aynan Meta IT School?</h2>
+    </div>
+    <div class="feat-grid">
+      <div class="feat rv"><span class="ico">👨‍💻</span><h3>Tajribali mentor</h3><p>Frontend va Backend bo'yicha 5 yillik tajribaga ega mentor dars beradi.</p></div>
+      <div class="feat rv"><span class="ico">🛠️</span><h3>Amaliy yondashuv</h3><p>Nazariyadan ko'ra ko'proq amaliyot. Real loyihalar ustida ishlaysiz.</p></div>
+      <div class="feat rv"><span class="ico">🏢</span><h3>Bepul coworking</h3><p>Har kuni 07:00 dan 19:00 gacha bepul ishlash va o'qish xonasi.</p></div>
+      <div class="feat rv"><span class="ico">📶</span><h3>Bepul Wi-Fi</h3><p>Markazda tezkor internet. Darsdan tashqari ham mashq qiling.</p></div>
+      <div class="feat rv"><span class="ico">🎓</span><h3>Sertifikat va diplom</h3><p>O'qishni tugatgan o'quvchilarga sertifikat va diplom topshiriladi.</p></div>
+      <div class="feat rv"><span class="ico">🤝</span><h3>Networking</h3><p>Boshqa o'quvchilar va dasturchilar bilan tanishish imkoniyati.</p></div>
+    </div>
+  </div>
+
+  <div class="container section">
+    <div class="cta-band rv">
+      <div>
+        <h2>Birinchi qadamni bugun qo'ying</h2>
+        <p>Ismingiz va telefon raqamingizni qoldiring. Administrator siz bilan bog'lanadi.</p>
+      </div>
+      <a class="btn btn-lime" href="#royxat" data-link>Ro'yxatdan o'tish <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KURSLAR ============ -->
+<section class="page" id="page-kurslar" data-title="Kurslar | Meta IT School" hidden>
+  <div class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Kurslar</span>
+      <h1>O'zingizga mos <span class="grad">yo'nalishni</span> tanlang</h1>
+      <p class="lead">Davomiyligi va to'lov miqdori guruhga qarab farq qiladi. Aniq ma'lumotni administratordan olishingiz mumkin.</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="course-list">
+      <article class="course rv" style="--hue:#7c5cff">
+        <div class="course-top"><span class="chip">Bootcamp</span><span class="age">Yoshlar va kattalar</span></div>
+        <h3>Frontend</h3>
+        <p>Web sahifalar va ilovalarning foydalanuvchi ko'radigan qismini yaratishni o'rganasiz.</p>
+        <ul class="ticks"><li>HTML va CSS</li><li>JavaScript</li><li>Zamonaviy frontend texnologiyalari</li><li>Frontend uchun backend asoslari</li><li>Ma'lumotlar bazasi bilan tanishuv</li></ul>
+        <a class="btn btn-lime" href="#royxat" data-link data-course="Frontend">Yozilish <span class="arr">→</span></a>
+      </article>
+      <article class="course rv" style="--hue:#3de0ff">
+        <div class="course-top"><span class="chip">Bootcamp</span><span class="age">Yoshlar va kattalar</span></div>
+        <h3>Backend</h3>
+        <p>Saytning server qismi, ma'lumotlar saqlash va ular bilan ishlashni o'rganasiz.</p>
+        <ul class="ticks"><li>Server tomoni dasturlash</li><li>Ma'lumotlar bazasi</li><li>Frontend bilan bog'lash</li><li>Amaliy loyihalar</li></ul>
+        <a class="btn btn-lime" href="#royxat" data-link data-course="Backend">Yozilish <span class="arr">→</span></a>
+      </article>
+      <article class="course rv" style="--hue:#9d8bff">
+        <div class="course-top"><span class="chip">To'liq yo'nalish</span><span class="age">Yoshlar va kattalar</span></div>
+        <h3>Web dasturlash (Frontend + Backend)</h3>
+        <p>Frontend va Backend birga. Saytni noldan oxirigacha o'zingiz yasay olasiz.</p>
+        <ul class="ticks"><li>Frontend va Backend bitta kursda</li><li>Bootcamp formati</li><li>Mentor nazorati</li><li>Sertifikat va diplom</li></ul>
+        <a class="btn btn-lime" href="#royxat" data-link data-course="Web dasturlash (Frontend + Backend)">Yozilish <span class="arr">→</span></a>
+      </article>
+      <article class="course rv" style="--hue:#c9ff4a">
+        <div class="course-top"><span class="chip">Bolalar uchun</span><span class="age">7-19 yosh</span></div>
+        <h3>Bolalar uchun IT</h3>
+        <p>Farzandingiz dasturlash olamiga qiziqarli va tushunarli tarzda kiradi.</p>
+        <ul class="ticks"><li>7 yoshdan 19 yoshgacha</li><li>Mantiqiy fikrlash</li><li>Dasturlash asoslari</li><li>Kichik loyihalar</li></ul>
+        <a class="btn btn-lime" href="#royxat" data-link data-course="Bolalar uchun IT (7-19 yosh)">Yozilish <span class="arr">→</span></a>
+      </article>
+      <article class="course rv" style="--hue:#ff7a59">
+        <div class="course-top"><span class="chip">Bolalar uchun</span><span class="age">7-19 yosh</span></div>
+        <h3>Robototexnika</h3>
+        <p>Robotlarni o'zi yig'ib, dasturlab, texnikaga qiziqishini kuchaytiradi.</p>
+        <ul class="ticks"><li>Robotlarni yig'ish</li><li>Robotlarni dasturlash</li><li>Jamoada ishlash</li><li>Muhandislik fikrlashi</li></ul>
+        <a class="btn btn-lime" href="#royxat" data-link data-course="Robototexnika (7-19 yosh)">Yozilish <span class="arr">→</span></a>
+      </article>
+    </div>
+  </div>
+
+  <div class="container section">
+    <div class="sec-head rv"><span class="eyebrow">Savollar</span><h2>Ko'p so'raladigan savollar</h2></div>
+    <div class="faq rv">
+      <details><summary>Kurs narxi qancha?</summary><p>Narx yo'nalish va guruhga qarab belgilanadi. Aniq summani +998 94 154 44 88 raqami yoki Telegramdagi @metaitschool_admin orqali bilib oling.</p></details>
+      <details><summary>Kurs necha oy davom etadi?</summary><p>Davomiylik yo'nalishga bog'liq. Administrator sizga mos guruh va jadvalni aytib beradi.</p></details>
+      <details><summary>Bolam necha yoshdan o'qiy oladi?</summary><p>Bolalar uchun IT va robototexnika kurslari 7 yoshdan 19 yoshgacha bo'lgan o'quvchilar uchun.</p></details>
+      <details><summary>Oldin dasturlashni bilmasam ham bo'ladimi?</summary><p>Ha, boshlang'ich darajadan o'qishingiz mumkin. Mentor har bir o'quvchiga yordam beradi.</p></details>
+      <details><summary>Dars tugagach nima beriladi?</summary><p>O'qishni tugatgan o'quvchilar sertifikat va diplom oladi.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BIZ HAQIMIZDA ============ -->
+<section class="page" id="page-haqimizda" data-title="Biz haqimizda | Meta IT School" hidden>
+  <div class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Biz haqimizda</span>
+      <h1>Andijonda <span class="grad">IT kasb</span> o'rgatamiz</h1>
+      <p class="lead">Meta IT School dasturlashni noldan o'rganmoqchi bo'lganlar uchun ochilgan o'quv markazi. Bizda 700 dan ortiq o'quvchi tahsil olgan.</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text rv">
+        <h2>Biz nima qilamiz</h2>
+        <p>Markazda web dasturlash bo'yicha Frontend va Backend bootcamp hamda 7-19 yoshdagilar uchun IT va robototexnika kurslari o'tiladi.</p>
+        <p>Darslar amaliyotga yo'naltirilgan. O'quvchi o'rgangan narsasini darhol loyihada sinab ko'radi, mentor esa xatolarni birga tahlil qiladi.</p>
+        <p>Markazda bepul Wi-Fi bor, bepul coworking xonasi har kuni 07:00 dan 19:00 gacha ochiq.</p>
+      </div>
+      <div class="mentor rv">
+        <div class="avatar" aria-hidden="true">BX</div>
+        <h3>Bunyod Xurvaliyev</h3>
+        <span class="chip">Frontend va Backend mentori</span>
+        <p>Frontend va Backend bo'yicha 5 yillik tajriba.</p>
+      </div>
+    </div>
+    <div class="stat-row">
+      <div class="stat rv"><b data-count="700" data-suffix="+">700+</b><span>tayyorlangan o'quvchi</span></div>
+      <div class="stat rv"><b data-count="5" data-suffix=" yil">5 yil</b><span>mentor tajribasi</span></div>
+      <div class="stat rv"><b data-count="5" data-suffix=" ta">5 ta</b><span>yo'nalish</span></div>
+      <div class="stat rv"><b>5.0</b><span>Yandex Maps bahosi</span></div>
+    </div>
+  </div>
+  <div class="container section">
+    <div class="sec-head rv"><span class="eyebrow">Imkoniyatlar</span><h2>Markazimizda sizni nima kutmoqda</h2></div>
+    <div class="feat-grid">
+      <div class="feat rv"><span class="ico">📶</span><h3>Bepul Wi-Fi</h3><p>Markaz ichida tezkor internet.</p></div>
+      <div class="feat rv"><span class="ico">🏢</span><h3>Bepul coworking</h3><p>07:00 dan 19:00 gacha ishlash xonasi.</p></div>
+      <div class="feat rv"><span class="ico">🤝</span><h3>Networking</h3><p>Hamfikr yoshlar va dasturchilar bilan tanishuv.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NATIJALAR ============ -->
+<section class="page" id="page-natijalar" data-title="Natijalar | Meta IT School" hidden>
+  <div class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Natijalar</span>
+      <h1>O'quvchilarimizning <span class="grad">yutuqlari</span></h1>
+      <p class="lead">Markaz o'z Telegram kanalida e'lon qilgan natijalardan ba'zilari.</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="timeline">
+      <div class="tl rv"><span class="tl-ico">🎓</span><div><h3>Bitiruv marosimi</h3><p>Web dasturlash yo'nalishi o'quvchilariga sertifikat va diplomlar topshirildi.</p></div></div>
+      <div class="tl rv"><span class="tl-ico">🏆</span><div><h3>"100 Millionlik Grand" g'olibi</h3><p>Markaz o'quvchisi "100 Millionlik Grand" tanlovida g'olib bo'ldi.</p></div></div>
+      <div class="tl rv"><span class="tl-ico">💼</span><div><h3>ABBA MEDIA ga ishga kirdi</h3><p>O'quvchilardan biri o'qishdan so'ng ABBA MEDIA kompaniyasida ish boshladi.</p></div></div>
+      <div class="tl rv"><span class="tl-ico">🌍</span><div><h3>Xorijiy buyurtmalar</h3><p>Markaz ma'lumotiga ko'ra, dasturchilari Niderlandiya, Yaponiya, Koreya, Rossiya va Polsha mijozlari uchun frilans ishlaydi. Bu markazning o'z xabari.</p></div></div>
+    </div>
+    <div class="review rv">
+      <div class="stars" aria-label="5 yulduz">★★★★★</div>
+      <p>"Ajoyib kurs, mamnun bo'ldim!"</p>
+      <span>Yandex Maps sharhidan (bahosi 5.0, 28 ta baho)</span>
+    </div>
+  </div>
+  <div class="container section">
+    <div class="cta-band rv">
+      <div><h2>Keyingi muvaffaqiyat hikoyasi sizniki bo'lsin</h2><p>Yangi guruhga yoziling.</p></div>
+      <a class="btn btn-lime" href="#royxat" data-link>Ro'yxatdan o'tish <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALOQA VA RO'YXAT ============ -->
+<section class="page" id="page-royxat" data-title="Ro'yxatdan o'tish | Meta IT School" hidden>
+  <div class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Ro'yxatdan o'tish</span>
+      <h1>Kursga <span class="grad">yoziling</span></h1>
+      <p class="lead">Ma'lumotlaringizni qoldiring. Administrator tez orada siz bilan bog'lanadi.</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="reg-grid">
+      <form class="form rv" id="regForm" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="firstName">Ism</label>
+            <input id="firstName" name="firstName" type="text" autocomplete="given-name" placeholder="Masalan, Aziz" maxlength="40" required>
+            <small class="err" data-err="firstName"></small>
+          </div>
+          <div class="field">
+            <label for="lastName">Familiya</label>
+            <input id="lastName" name="lastName" type="text" autocomplete="family-name" placeholder="Masalan, Karimov" maxlength="40" required>
+            <small class="err" data-err="lastName"></small>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="phone">Telefon raqam</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 (90) 123-45-67" required>
+            <small class="err" data-err="phone"></small>
+          </div>
+          <div class="field">
+            <label for="age">Yosh</label>
+            <input id="age" name="age" type="number" inputmode="numeric" min="5" max="70" placeholder="Masalan, 17" required>
+            <small class="err" data-err="age"></small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="direction">Yo'nalish</label>
+          <select id="direction" name="direction" required>
+            <option value="">Yo'nalishni tanlang</option>
+            <option>Frontend</option>
+            <option>Backend</option>
+            <option>Web dasturlash (Frontend + Backend)</option>
+            <option>Bolalar uchun IT (7-19 yosh)</option>
+            <option>Robototexnika (7-19 yosh)</option>
+          </select>
+          <small class="err" data-err="direction"></small>
+        </div>
+        <button class="btn btn-lime btn-block" type="submit" id="submitBtn"><span class="btn-label">Ro'yxatdan o'tish</span><span class="spinner" aria-hidden="true"></span></button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact rv">
+        <h3>Biz bilan bog'laning</h3>
+        <ul class="contact-list">
+          <li><span class="ico">📞</span><div><small>Telefon</small><a href="tel:+998941544488">+998 94 154 44 88</a></div></li>
+          <li><span class="ico">✈️</span><div><small>Telegram admin</small><a href="https://t.me/metaitschool_admin" target="_blank" rel="noopener">@metaitschool_admin</a></div></li>
+          <li><span class="ico">📣</span><div><small>Telegram kanal</small><a href="https://t.me/metaitschool" target="_blank" rel="noopener">@metaitschool</a></div></li>
+          <li><span class="ico">📸</span><div><small>Instagram</small><a href="https://instagram.com/metaitschool" target="_blank" rel="noopener">@metaitschool</a></div></li>
+          <li><span class="ico">▶️</span><div><small>YouTube</small><a href="https://www.youtube.com/@metaitschool" target="_blank" rel="noopener">@metaitschool</a></div></li>
+          <li><span class="ico">📍</span><div><small>Manzil</small><span>Andijon shahri, Milliy Tiklanish ko'chasi, 11V</span></div></li>
+          <li><span class="ico">🕒</span><div><small>Ish vaqti</small><span>20:00 gacha. Coworking 07:00 dan 19:00 gacha</span></div></li>
+        </ul>
+        <a class="btn btn-ghost btn-block" href="https://yandex.com/maps/org/meta_it_school/135258236209/" target="_blank" rel="noopener">Xaritada ochish <span class="arr">↗</span></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <div>
+      <a class="logo" href="#bosh" data-link><span class="logo-mark">M</span><span class="logo-text">Meta <b>IT School</b></span></a>
+      <p>Andijondagi IT o'quv markazi.</p>
+    </div>
+    <div class="foot-links">
+      <a href="#kurslar" data-link>Kurslar</a>
+      <a href="#haqimizda" data-link>Biz haqimizda</a>
+      <a href="#natijalar" data-link>Natijalar</a>
+      <a href="#royxat" data-link>Ro'yxatdan o'tish</a>
+    </div>
+    <div class="foot-links">
+      <a href="https://t.me/metaitschool" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://instagram.com/metaitschool" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/@metaitschool" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </div>
+  <div class="container copy">© <span id="year">2026</span> Meta IT School. Barcha huquqlar himoyalangan.</div>
+</footer>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <div class="check" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27 L23 35 L38 18"/></svg></div>
+    <h2 id="modalTitle">Arizangiz qabul qilindi</h2>
+    <p id="modalText">Administrator tez orada siz bilan bog'lanadi.</p>
+    <button class="btn btn-lime" id="modalClose" type="button">Yaxshi</button>
+  </div>
+</div>
+
+<script src="./index.js"></script>
+</body>
+</html>
